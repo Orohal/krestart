@@ -1,11 +1,11 @@
 # Clone Statistics
 
-Last updated: 2026-11-29 (UTC)
+Last updated: 2026-11-30 (UTC)
 
 ## Current GitHub traffic
 
-- Unique cloners (rolling 14 days): **79**
-- Total clone operations (rolling 14 days): **151**
+- Unique cloners (rolling 14 days): **78**
+- Total clone operations (rolling 14 days): **157**
 
 ## Tracking history
 
@@ -55,3 +55,4 @@ Last updated: 2026-11-29 (UTC)
 | 2026-11-27 | 79 | 147 |
 | 2026-11-28 | 78 | 148 |
 | 2026-11-29 | 79 | 151 |
+| 2026-11-30 | 78 | 157 |
